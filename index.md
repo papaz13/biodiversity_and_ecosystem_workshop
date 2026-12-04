@@ -25,7 +25,7 @@ Desarrollar las capacidades de actores locales y responsables de la toma de deci
 ### Día 2 · 19 de noviembre — Google Earth Web (sin código)
 
 **Moderadores:** Sylvia Wilson, Paul Berkowitz  
-**Capacitadores:** Tanya Birch y Paula Paz
+**Capacitadores:** Tanya Birch, Joel Conkling,  Paula Paz
 
 | Horario | Sesión | Material |
 |:--------|:-------|:---------|
